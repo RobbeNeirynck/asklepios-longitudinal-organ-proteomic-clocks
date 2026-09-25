@@ -81,7 +81,7 @@ The SEM analysis is a two-step process:
     *   **Output:** `Results/agegap_sex_adjusted.csv`. This file is the required input for the next step.
 
 ```bash
-cd Scripts  # if not already in Scripts/
+cd Scripts 
 Rscript SEM_prepare_agegaps.R
 ```
 
@@ -101,7 +101,7 @@ python SEM_FGES_network.py
 
 To run the tissue enrichment analysis:
 ```bash
-cd Scripts # if not already in Scripts/
+cd Scripts 
 Rscript GTEx_SomaScan_Enrichment_Analysis.R
 ```
 
