@@ -1,5 +1,7 @@
 # Organ Proteomic Aging Clocks
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22959864.svg)](https://doi.org/10.5281/zenodo.22959864)
+
 This repository contains the key methodological scripts written for our manuscript "Longitudinal dynamics of organ-specific proteomic aging clocks over a decade of midlife"
 
 A preprint is available at https://www.biorxiv.org/content/10.64898/2026.02.17.706320v1
@@ -121,4 +123,6 @@ If you use this code or data in your research, please cite our preprint:
 }
 ```
 
+The version of the code used in the manuscript is archived on Zenodo:
 
+Neirynck, R. E. et al. Longitudinal dynamics of organ-specific proteomic aging clocks over a decade of midlife. *asklepios-longitudinal-organ-proteomic-clocks*, version v1.0.0. Zenodo. https://doi.org/10.5281/zenodo.22959864 (2026).
