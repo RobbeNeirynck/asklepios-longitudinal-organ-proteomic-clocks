@@ -121,9 +121,7 @@ From the `Scripts/` directory, run:
 Rscript Protein_Age_Pathway_Enrichment.R
 ```
 
-This reproduces the 14 significant collapsed pathways reported in Fig. 1c, using the signed age t-statistics, the largest absolute t-statistic per gene label, seed 201, and four workers. GO biological process, cellular component and molecular function are tested separately; KEGG Legacy and KEGG Medicus are combined. Gene-set sizes are restricted to 15-500 genes present in the ranked list. Benjamini-Hochberg adjustment is applied within each collection before pathway collapsing and significance filtering.
-
-The original analysis grouped unannotated aptamers under the shared `None` label in the ranked background. The script restores this label from the blank gene annotations in S1 to reproduce the original analysis. `all_results.csv` contains every tested pathway and a `retained` flag; `significant_collapsed_results.csv` contains the Fig. 1c results.
+This script reproduces the pathway enrichment results reported in Fig. 1c and provided in the Source Data file (sheet `Fig1c`).
 
 ### License
 This project is covered under the MIT License.
