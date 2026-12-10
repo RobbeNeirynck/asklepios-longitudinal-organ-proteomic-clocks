@@ -1,4 +1,4 @@
-# Organ Proteomic Aging Clocks
+# Longitudinal dynamics of organ-specific proteomic aging clocks over a decade of midlife
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22959864.svg)](https://doi.org/10.5281/zenodo.22959864)
 
