@@ -45,7 +45,7 @@ Rscript Setup/install_dependencies.R
 ### Data
 Individual-level Asklepios data is not publicly available. To test scripts and verify data structure, a permuted subset of the original data is provided in the `Data/` folder.
 
-The published protein-age association summary statistics from Supplementary Data 1, sheet S1, are provided in `Data/Supplementary_Data_1_S1.csv`. These are the original, unpermuted summary statistics and contain no individual-level measurements.
+The published protein-age association summary statistics from Supplementary Data 1, sheet S1, are provided in `Data/Supplementary_Data_1_S1.csv`.
 
 #### Using Your Own Data
 To run these scripts on your own dataset, format your files to match the structure in `Data/`:
